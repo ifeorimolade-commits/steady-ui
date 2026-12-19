@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Introduction" />
+
+# Steady UI
+
+A small React and TypeScript component library built on design tokens.
+
+## Tokens
+
+Every color, space, radius and text size comes from a CSS custom property in `src/tokens/tokens.css`. Names describe the job, not the look: `--color-primary`, not `--purple`. To rebrand, change the values there and recheck the contrast ratios noted beside them.
+
+- **Color:** `--color-bg`, `--color-surface`, `--color-text`, `--color-text-muted`, `--color-primary`, `--color-primary-hover`, `--color-on-primary`, `--color-border`, `--color-focus`, `--color-danger`
+- **Space:** `--space-1` to `--space-6` (4, 8, 12, 16, 24, 32px)
+- **Radius:** `--radius-sm` (6px), `--radius-md` (12px)
+- **Type:** `--font-sans`, `--text-sm` (14px), `--text-md` (16px), `--text-lg` (20px)
+
+## Components
+
+- **Button** triggers an action. It has three variants, three sizes, and disabled and loading states.
+- **Input** is a labeled text field with an optional hint and error message.
+- **Card** groups a title, a short text and an optional action, using Button.
+
+## Accessibility rules
+
+- Text has at least 4.5:1 contrast. Control borders and focus rings have at least 3:1.
+- Components use native elements first: `button`, `label`, `input`, `article`.
+- Keyboard focus is always visible, using `--color-focus`.
+- Color is never the only signal. Errors say "Error:" and required fields say "(required)".
+- Motion stops when someone asks for reduced motion.
+
+Every story is checked with axe through the accessibility addon. Automated checks miss things, so also test with a keyboard and a screen reader.

@@ -1,0 +1,42 @@
+/*
+ * Steady UI design tokens.
+ * Contrast ratios are WCAG 2.x, rounded down. Text needs 4.5:1 (AA);
+ * control borders and focus rings need 3:1.
+ */
+:root {
+  /* Backgrounds */
+  --color-bg: #faf9fc;
+  --color-surface: #ffffff;
+
+  /* Text */
+  --color-text: #231f2e; /* on bg 15.31:1, on surface 16.06:1 */
+  --color-text-muted: #5f5870; /* on bg 6.42:1, on surface 6.73:1 */
+
+  /* Primary action */
+  --color-primary: #6750a4; /* as text: on bg 6.14:1, on surface 6.44:1 */
+  --color-primary-hover: #523d8a; /* as text: on bg 8.36:1, on surface 8.77:1 */
+  --color-on-primary: #ffffff; /* on primary 6.44:1, on primary-hover 8.77:1 */
+
+  /* Lines and states */
+  --color-border: #857d96; /* not text: on bg 3.72:1, on surface 3.90:1 */
+  --color-focus: #4f2fd6; /* not text: on bg 7.38:1, on surface 7.74:1 */
+  --color-danger: #b3261e; /* on bg 6.23:1, on surface 6.53:1 */
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+
+  /* Type */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+}
